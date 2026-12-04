@@ -69,3 +69,5 @@ This project is created to practice basic Python programming concepts and unders
 
 ## 📄 License
 This project is open-source and available for educational purposes.
+
+This part is for my practical experience.
